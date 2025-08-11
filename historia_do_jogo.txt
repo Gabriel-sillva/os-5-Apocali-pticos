@@ -1,0 +1,84 @@
+RPG 3D em Mundo Aberto (Web) — Projeto "Os 5 Apocalípticos"
+________________________________________
+1. Conceito Geral
+•	RPG em mundo aberto 3D para web, com combate em tempo real.
+•	Cinco personagens jogáveis com histórias interligadas.
+•	Objetivo final: derrotar um boss principal.
+•	Mundo com exploração livre, missões principais e secundárias.
+•	Escolhas do jogador afetam missões, eventos e reações do mundo.
+________________________________________
+2. Estilo Visual
+•	Visual realista e detalhado, inspirado em God of War.
+•	Iluminação e sombras imersivas.
+•	Ambientes com clima dinâmico e ciclo de dia/noite.
+•	Ambiente pós-apocalíptico, sombrio e tenso, para casar com o título "Os 5 Apocalípticos".
+________________________________________
+3. Personagens
+Melvin (Brasil)
+•	Origem: Favela urbana do Rio de Janeiro, onde aprendeu capoeira desde criança.
+•	Estilo de luta: Capoeira afro-brasileira, com movimentos ágeis, ginga e ataques fluidos usando duas espadas (dual wield).
+•	Personalidade: Protetor e determinado, sempre luta para defender os mais fracos e valoriza a união do grupo.
+•	Função: Ágil e protetor.
+•	Ponto forte: Ataques rápidos, combos fluidos.
+Kelvin (Brasil)
+•	Origem: São Paulo, envolvido em uma vida difícil nas ruas, mestre em infiltração e combate furtivo.
+•	Estilo de luta: Uso de katana e lâminas duplas com movimentos rápidos e letais, combinando furtividade e agressividade.
+•	Personalidade: Bad boy misterioso, calado, mas com forte senso de justiça, um verdadeiro anti-herói.
+•	Função: Guerreiro furtivo.
+•	Ponto forte: Infiltração e dano crítico.
+Du Rocks (Noruega)
+•	Origem: Região montanhosa da Noruega, ex-músico de heavy metal que virou guerreiro após o apocalipse.
+•	Estilo de luta: Tank pesado usando uma guitarra adaptada como machado, ataques brutais e defesa alta.
+•	Personalidade: Forte e resistente, é o “escudo” do grupo, mas com uma veia artística e senso de humor ácido.
+•	Função: Tank forte.
+•	Ponto forte: Ataques poderosos e alta defesa.
+Emy (Inglaterra)
+•	Origem: Londres, especializada em espionagem e artes furtivas, experiente em uso de gadgets e armas escondidas.
+•	Estilo de luta: Ágil e traiçoeira, usa adagas, facas de arremesso e dispositivos como lâminas venenosas, faca explosiva, e gancho para movimentação rápida.
+•	Personalidade: Fria e calculista, mas leal ao grupo; gosta de usar a inteligência para surpreender os inimigos.
+•	Função: Assassina ágil e traiçoeira.
+•	Ponto forte: Ataques furtivos e de surpresa.
+Hana (Japão)
+•	Origem: Tóquio, filha de engenheiros especialistas em tecnologia, combinou explosivos e gadgets com combate corpo a corpo.
+•	Estilo de luta: Brincalhona e caótica, usa um pequeno martelo/marreta junto a explosivos e equipamentos tecnológicos para ataques surpresa.
+•	Personalidade: Divertida e imprevisível, adora o caos controlado e anima o grupo mesmo nos momentos mais tensos.
+•	Função: Caótica e imprevisível.
+•	Ponto forte: Controle de multidão e ataques surpresa.
+________________________________________
+4. Mundo e Cenários — Mapa Conceitual Apocalíptico
+Regiões Principais
+1.	Cidade Caída de Luminara
+Antiga metrópole em ruínas, centro inicial do jogo. Ruas destruídas, prédios derrubados, cheia de destroços e áreas perigosas.
+2.	Floresta Negra de Selvaris
+Zona contaminada e sombria, infestada por mutantes e criaturas selvagens, cheia de neblina e vegetação tóxica.
+3.	Montanhas Desoladas de Drakmor
+Terra seca e áspera, com abismos profundos, cavernas escuras e restos de antigos postos militares.
+4.	Pântano de Morgrath
+Área tóxica com águas paradas e gases venenosos, lar de perigos ambientais e monstros mutantes.
+5.	Fortaleza do Eclipse
+Base sombria e fortificada onde o boss final reside, com um clima opressivo e cheio de armadilhas.
+________________________________________
+Fluxo de Exploração
+•	O jogador começa na Cidade Caída de Luminara.
+•	Pode explorar livremente outras regiões, mas algumas áreas estarão bloqueadas inicialmente.
+•	Missões principais conduzem progressivamente às regiões mais perigosas, até a Fortaleza do Eclipse.
+•	Missões secundárias e eventos são espalhados por todas as regiões, com recompensas e consequências variadas.
+________________________________________
+5. Mecânicas de Gameplay
+•	Movimentação: andar, correr, pular, escalar, nadar.
+•	Combate: combos, defesa, esquiva, ataques especiais, armas secundárias (gadgets, explosivos).
+•	Progressão: experiência (XP), habilidades, equipamentos.
+•	Inventário e crafting: criar, melhorar e reparar equipamentos e armas.
+•	Sistema de escolhas: decisões que impactam missões, desbloqueios, diálogos e finais alternativos.
+________________________________________
+6. Narrativa e Missões
+•	História principal dividida em atos.
+•	Missões secundárias com recompensas únicas.
+•	Sistema de escolhas que influencia a narrativa, eventos e desbloqueios.
+•	Relações entre personagens são afetadas pelas decisões do jogador.
+•	Consequências visíveis no mundo e nas reações dos NPCs.
+________________________________________
+7. Inimigos e Boss
+•	Inimigos comuns variados com IA básica e táticas diferentes.
+•	Mini-bosses regionais com habilidades únicas e padrões de ataque próprios.
+•	Boss final com múltiplas fases, mecânicas complexas e uso de ambiente para dificultar o combate.
